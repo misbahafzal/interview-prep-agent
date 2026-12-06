@@ -28,35 +28,42 @@ The order matters: mentor first, to find out what to practise. Interviewer for t
 
 ## Quick start
 
-1. Open [`AGENT.md`](./AGENT.md) and copy the block under **Part 1: Standing instructions**.
+1. Copy the whole of [`AGENT.md`](./AGENT.md).
 2. Paste it into your AI's custom instructions or project instructions. In any chat, you can also paste it as your first message.
-   Coding agents that read a file can use `AGENT.md` directly. Save it as `AGENT.md`, `AGENTS.md` or `CLAUDE.md`, whichever name your tool reads.
-3. Start with the mentor:
+   Coding agents that read a file can use it directly. Save it as `AGENT.md`, `AGENTS.md` or `CLAUDE.md`, whichever name your tool reads.
+3. Start a session with commands:
 
    ```text
-   MODE: MENTOR
-   Run a 20-minute diagnostic, then build me a four-week plan.
+   SETUP: JOB DESCRIPTION
+   START: DIAGNOSTIC
+   MODE: INTERVIEW
+   MOVE: CHANGE REQUIREMENTS
+   MODE: REVIEW
    ```
 
-4. Then switch to `MODE: INTERVIEW` for practice, and `MODE: REVIEW` at the end of each session.
+4. At the end of each session, copy the progress note it writes, and paste it with `RESUME` next time.
 
 ## What's inside
 
-- **Standing instructions** for all three modes, plus a progress note you carry from one session to the next
-- **Job description setup:** paste a public job posting and every question is aimed at that role
-- **Nine moves**, each with a copyable prompt, what good looks like, and the common trap:
-  - Interviewer: change the requirements, explain it back, kill the happy path, three follow-ups only, argue the other side, grill me on my own projects, behavioural answers from real stories
-  - Reviewer: break my solution, score me honestly
-- **Interviewer personas** (friendly, sceptic, rushed, silent)
-- **Where AI will quietly mislead you,** and how to check it
-- **A sample week** that fits around a full-time job
+`AGENT.md` holds instructions only, written for the AI to follow:
+
+- **Rules** that apply in every mode
+- **Three modes:** mentor, interviewer, reviewer
+- **Setup commands:** job description, diagnostic, resume from a progress note
+- **Nine moves** you trigger by name:
+  - Interviewer: change requirements, explain it back, kill the happy path, three follow-ups, argue the other side, grill my project, behavioural stories
+  - Reviewer: break my solution, score me
+- **Four interviewer personas:** friendly, sceptic, rushed, silent
+- **A progress note** format to carry between sessions
+
+The reasoning, examples and a sample weekly plan are in the article.
 
 ## Good to know
 
 - Use only public job postings and made-up or public practice problems. Don't paste confidential material, and don't ask the AI to recall real interview questions from any company.
 - AI can be confidently wrong, especially about complexity and code. Run the code, and check numbers against official docs.
 - An AI score reflects the rubric in this file, not how a real hiring committee would rate you. Use the agent for volume, then do a few mocks with real people for calibration.
-- The prompts have been written for general chat AIs. Results vary by tool and model, so adjust the wording to suit yours.
+- The instructions are written for general chat AIs. Results vary by tool and model, so adjust the wording to suit yours.
 
 ## Contributing
 
