@@ -6,7 +6,7 @@ A free, copy-and-paste instruction file for senior software engineer interview p
 
 No sign-up. No credits. One file: [`AGENT.md`](./AGENT.md).
 
-> Read the full write-up: [Medium article: coming soon](#)
+> Read the full write-up: [Medium article](https://medium.com/lets-code-future/my-3-mode-ai-agent-system-for-interview-prep-plus-the-exact-file-i-use-a7af8d5e79f0)
 
 ---
 
